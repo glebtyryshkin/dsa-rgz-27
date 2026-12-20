@@ -1,6 +1,6 @@
 # Подключение продавцов маркетплейса
 
-[![CI/CD](https://github.com/glebtyryshkin/dsa-rgz-27-final/actions/workflows/pipeline.yml/badge.svg?branch=main)](https://github.com/glebtyryshkin/dsa-rgz-27-final/actions/workflows/pipeline.yml)
+[![CI/CD](https://github.com/glebtyryshkin/dsa-rgz-27/actions/workflows/pipeline.yml/badge.svg?branch=main)](https://github.com/glebtyryshkin/dsa-rgz-27/actions/workflows/pipeline.yml)
 
 РГЗ, вариант 27. Продавец подаёт заявку. Модератор может вернуть её на доработку, отклонить или передать на проверку. Для одобрения нужны два положительных ответа: от службы безопасности и финансового отдела.
 
