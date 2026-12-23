@@ -22,7 +22,7 @@ Name = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max
 ActorName = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=100), PgText]
 TaxId = Annotated[str, StringConstraints(pattern=r"^(?:[0-9]{10}|[0-9]{12})$")]
 Email = Annotated[str, StringConstraints(strip_whitespace=True, max_length=254,
-                                         pattern=r"^[^\s@]+@[^\s@]+\.[^\s@]+$"), PgText]
+                                         pattern=r"^[^\s@]+@[^\s@.]+(?:\.[^\s@.]+)+$"), PgText]
 Turnover = Annotated[Decimal, Field(ge=0, max_digits=16, decimal_places=2, allow_inf_nan=False)]
 Account = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=80), PgText]
 Comment = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=1000), PgText]
